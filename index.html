@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Kisaufaa Mecca - To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="page-wrapper">
+        
+        <nav id="profile-navbar">
+            <div class="nav-content">
+
+                <div>
+                    <h1 id="nama">Kisaufaa Mecca Andiartha</h1>
+                    <p id="jabatan">Junior Web Dev</p>
+                </div>
+
+                <div class="time-display">
+                    <span id="current-time">Loading...</span>
+                </div>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <h2 class="section-title">To Do List</h2> 
+
+            <div class="control-area">
+                <button id="add-todo-btn" class="control-btn add-btn">+ Add Todo</button>
+                <button id="completed-btn" class="control-btn done-btn">COMPLETED</button>
+            </div>
+            
+            <div class="date-filter-area">
+                <label for="filter-date">Filter Deadline:</label>
+                <input type="date" id="filter-date">
+                <button id="reset-filter-btn">Reset</button>
+            </div>
+            <div class="list-header-wrapper">
+                <h2 class="list-title">Daftar Tugas </h2>
+                <button id="delete-all-btn" class="delete-all-btn hidden">Hapus Semua Tasks</button>
+            </div>
+
+            <ul id="task-list-todo" class="task-list-container active-list"> 
+                </ul>
+            
+            <div id="todo-form-modal" class="modal hidden">
+                <div class="modal-content">
+                    <h3>Tambah Tugas Baru</h3>
+
+                    <textarea id="task-textarea" placeholder="Tulis tugasnya di sini..."></textarea>
+                    
+                    <label for="task-date">Deadline:</label>
+                    <input type="date" id="task-date">
+
+                    <label for="task-priority">Level Prioritas</label>
+                    <select id="task-priority">
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+
+                    <button id="submit-task-btn">Submit</button>
+                    <button id="close-form-btn" class="close-btn">X</button> 
+                </div>
+            </div>
+
+            <div id="completed-modal" class="modal hidden">
+                <div class="modal-content">
+                    <div class="modal-header">
+                         <h3>Tugas Selesai (Completed)</h3>
+                         <button id="close-completed-btn" class="close-btn">X</button> 
+                    </div>
+                    <ul id="task-list-done-modal" class="task-list-container">
+                        </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
